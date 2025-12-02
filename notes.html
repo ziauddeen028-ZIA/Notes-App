@@ -1,0 +1,81 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes-App</title>
+    <link rel="stylesheet" href="notes.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="header">
+        <h1>Quick Notes</h1>
+        <div class="header-btns">
+            <button id="add-notes">+ Add Notes</button>
+            <button id="themechange">🌙</button>
+        </div>
+    </div>
+
+
+
+    <center>
+        <div class="startnotes">
+            <h2>No Notes... <br><br>
+                <h4> Do you want to add Notes</h4>
+            </h2>
+            <button id="newNotes">+ Add Notes</button>
+        </div>
+    </center>
+
+
+    <div class="notes-container">
+
+
+        <div class="notes" id="notes">
+
+        </div>
+
+
+
+    </div>
+
+
+
+    <dialog>
+        <div class="dialog-container">
+            <div class="dialog-content">
+                <h2>Add New Note</h2>
+                <button id="close">✖️</button>
+            </div>
+
+            <div class="form-container">
+                <form>
+                    <div class="title">
+                        <label for="note-title">Title</label><br>
+                        <input type="text" id="note-title" class="title-input" placeholder="Enter note title..."
+                            required>
+                    </div>
+
+                    <div class="content">
+                        <label for="note-content">Content</label><br>
+                        <textarea class="content-input" id="note-content" placeholder="Write Your Notes here..."
+                            required></textarea>
+                    </div>
+
+                    <div class="dialog-buttons">
+                        <button type="button" class="cancel" id="cancel">Cancel</button>
+                        <button type="submit" class="save" id="save-notes">Save Notes</button>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </dialog>
+
+    <script src="notes.js">
+
+    </script>
+</body>
+
+</html>
